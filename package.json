@@ -11,6 +11,6 @@
   "license": "ISC",
   "dependencies": {
     "serverless-pseudo-parameters": "^2.5.0",
-    "uuid": "^8.0.0"
+    "uuid": "^14.0.0"
   }
 }
